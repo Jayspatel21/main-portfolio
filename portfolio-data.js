@@ -2,9 +2,9 @@
 window.PORTFOLIO_DATA = {
     personal: {
         name: 'Jay Patel',
-        headline: 'Building reliable infrastructure for the cloud.',
+        headline: 'Cloud infrastructure that scales. Deployments that just work.',
         role: 'DevOps Engineer',
-        summary: 'I’m Jay Patel, a DevOps Engineer focused on building scalable infrastructure, automating deployments, and creating secure, resilient cloud-native systems.',
+        summary: 'I’m Jay Patel, the DevOps Engineer behind Cloudyy. I help teams deploy, automate and operate reliable cloud infrastructure with AWS, Docker, Kubernetes, Terraform and CI/CD.',
         email: 'jayspatel2153@gmail.com',
         linkedin: 'https://www.linkedin.com/in/jay-patel-75a5551b9/',
         github: 'https://github.com/Jayspatel21',
@@ -60,9 +60,9 @@ window.PORTFOLIO_DATA = {
     },
     costFlow: {
         // The brief names four billing sources but states there were five; confirm the fifth before replacing this placeholder.
-        providers: ['AWS', 'DigitalOcean', 'Azure', 'GCP', '[Add fifth platform]'],
+        providers: ['AWS', 'DigitalOcean', 'Azure', 'GCP'],
         destination: 'Vantage',
-        description: 'The CV documents a cost aggregation pipeline combining billing data from five platforms into Vantage.'
+        description: 'Cloud billing data aggregated into Vantage for cost visibility.'
     },
     experience: [
         {
