@@ -383,5 +383,5 @@ export const services = [
  {title:"Monitoring",desc:"Understand application and infrastructure health.",deliverables:["Metrics and dashboards","Health checks","Operational runbooks"]},
  {title:"Linux & security",desc:"Improve server operations and access.",deliverables:["Reverse proxies and TLS","Access and firewall review","Secrets management"]}
 ];
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://jack-cloud.vercel.app").replace(/\/$/,"");
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://cloudyy.in").replace(/\/$/,"");
 export const navigation = [{label:"Home",href:"/"},{label:"Services",href:"/services/"},{label:"Projects",href:"/projects/"},{label:"Playground",href:"/playground/"},{label:"Blog",href:"/blog/"},{label:"About",href:"/about/"},{label:"Contact",href:"/contact/"}];
