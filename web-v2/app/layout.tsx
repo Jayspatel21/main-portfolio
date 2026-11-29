@@ -1,0 +1,7 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import {Header,Providers} from "@/components/shell";
+import {siteUrl,portfolio} from "@/lib/content";
+import "./globals.css";
+export const metadata:Metadata={metadataBase:new URL(siteUrl),title:{default:"Cloudyy | Jay Patel — Cloud & DevOps",template:"%s | Cloudyy"},description:"Cloud engineering, DevOps automation, technical projects and an interactive cloud playground.",alternates:{canonical:"/"},openGraph:{type:"website",siteName:"Cloudyy",images:[{url:"/cloudyy-social.png",width:1200,height:630,alt:"Cloudyy engineering"}]},twitter:{card:"summary_large_image",images:["/cloudyy-social.png"]},robots:{index:true,follow:true}};
+export default function RootLayout({children}:{children:React.ReactNode}) {return <html lang="en" suppressHydrationWarning><body><Providers><a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:bg-background focus:p-4">Skip to content</a><Header/><main id="main">{children}</main><footer className="mt-16 border-t border-border"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-8 text-sm text-muted-foreground"><span>Cloudyy / {portfolio.personal.name} · Built to explore.</span><nav className="flex flex-wrap gap-5"><Link href="/privacy/">Privacy</Link><a href={portfolio.personal.github}>GitHub</a><a href={portfolio.personal.linkedin}>LinkedIn</a><Link href="/contact/">Contact</Link></nav></div></footer></Providers></body></html>;}
