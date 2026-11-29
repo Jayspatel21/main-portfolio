@@ -514,3 +514,7 @@ h1, h2, h3, p { margin-top: 0; }
 #inquiry button:disabled { opacity:.55; cursor:not-allowed; }
 #inquiry-status { min-height:1.5em; }
 @media(max-width:680px){.inner-grid{grid-template-columns:1fr}.inner-content{padding-block:40px 64px}.inner-nav{gap:12px}.inner-links{gap:14px;width:100%}}
+
+/* Editorial pages */
+.article-body { max-width: 850px; } .article-body h2 { margin-top: 28px; } .article-body p { font-size: 16px; line-height: 1.85; } .article-body section + section { border-top: 1px solid var(--border); margin-top: 24px; padding-top: 8px; }
+@media (min-width:821px) and (max-width:1050px) { .nav-menu { gap:10px; } .nav-shell { gap:10px; } }
