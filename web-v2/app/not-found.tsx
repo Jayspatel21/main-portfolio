@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <div className="mx-auto max-w-3xl px-5 py-24"><p className="eyebrow">404 / Route not found</p><h1 className="my-5 text-4xl font-bold">Lost in the cloud?</h1><Link href="/" className="text-accent">Return home →</Link></div>;}

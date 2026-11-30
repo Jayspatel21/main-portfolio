@@ -1,0 +1,1 @@
+import type {MetadataRoute} from "next";import {articles,siteUrl,navigation} from "@/lib/content";export const dynamic="force-static";export default function sitemap():MetadataRoute.Sitemap{return [...navigation.map(n=>n.href),"/privacy/",...articles.map(a=>"/"+a.kind+"/"+a.slug+"/")].map(path=>({url:siteUrl+path}));}
