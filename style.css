@@ -473,3 +473,16 @@ h1, h2, h3, p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
     .pipeline-step::after, .flow-node, .certification-card, .project-card-compact { transition: none; }
 }
+/* Cloudyy identity and progressive enhancement */
+.brand-name { font-size: 19px; letter-spacing: -.055em; font-weight: 800; }
+.brand-domain { color: var(--cyan); font-weight: 600; font-size: .75em; }
+.hero-byline { margin: 22px 0 0; font: 500 12px/1.6 var(--font-mono); color: var(--muted); }
+.hero h1 { margin-top: 16px; font-size: clamp(40px, 5.2vw, 65px); }
+.hero h1 span { color: #91a8c1; }
+.service-card { min-height: 166px; padding-top: 46px; }
+.service-cta { margin-top: 24px; }
+[hidden] { display: none !important; }
+.cost-connectors { grid-template-rows: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1050px) and (min-width: 821px) { .nav-shell { gap: 14px; } .nav-menu { gap: 13px; } }
+@media (max-width: 820px) { .hero h1 { font-size: clamp(40px, 8vw, 64px); } html:not(.nav-ready) .site-header { position: relative; background: var(--bg-raised); } html:not(.nav-ready) .nav-shell { height: auto; padding-block: 12px; flex-wrap: wrap; } html:not(.nav-ready) .menu-toggle { display: none; } html:not(.nav-ready) .nav-menu { position: static; display: flex; flex-wrap: wrap; width: 100%; padding: 0; gap: 12px; background: transparent; border: 0; } html:not(.nav-ready) .hero { padding-top: 48px; } }
+@media (max-width: 600px) { .hero h1 { font-size: clamp(36px, 10vw, 48px); } .service-card { min-height: 0; } }

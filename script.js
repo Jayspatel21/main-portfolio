@@ -3,6 +3,7 @@ const header = document.querySelector('.site-header');
 const menuToggle = document.querySelector('.menu-toggle');
 const menu = document.querySelector('.nav-menu');
 const navLinks = [...document.querySelectorAll('.nav-link')];
+document.documentElement.classList.add('nav-ready');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const escapeHtml = (value = '') => String(value).replace(/[&<>"']/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
@@ -51,7 +52,7 @@ function populatePortfolio() {
     document.querySelector('[data-education-dates]').textContent = education.dates;
     document.querySelector('[data-education-result]').textContent = education.result;
     const certifications = document.querySelector('[data-certifications]');
-    if (certifications) certifications.innerHTML = data.certifications.map((certificate, index) => `<article class="certification-card reveal"><span>${String(index + 1).padStart(2, '0')}</span><h3>${escapeHtml(certificate.name)}</h3><p>${certificate.issuer ? escapeHtml(certificate.issuer) : 'Issuer not specified in CV'}</p></article>`).join('');
+    if (certifications) certifications.innerHTML = data.certifications.map((certificate, index) => `<article class="certification-card reveal"><span>${String(index + 1).padStart(2, '0')}</span><h3>${escapeHtml(certificate.name)}</h3><p>${certificate.issuer ? escapeHtml(certificate.issuer) : ''}</p></article>`).join('');
 }
 
 function closeMenu() {
@@ -67,7 +68,7 @@ menuToggle?.addEventListener('click', () => {
     menu?.classList.toggle('is-open', !isOpen);
 });
 navLinks.forEach((link) => link.addEventListener('click', closeMenu));
-document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeMenu(); });
+document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && menu?.classList.contains('is-open')) { closeMenu(); menuToggle?.focus(); } });
 document.addEventListener('click', (event) => {
     if (menu?.classList.contains('is-open') && !menu.contains(event.target) && !menuToggle?.contains(event.target)) closeMenu();
 });
